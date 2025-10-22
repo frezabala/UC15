@@ -1,20 +1,26 @@
-import { StatusBar } from 'expo-status-bar';
+
 import { StyleSheet, Text, View } from 'react-native';
 
+import Saudacao from './components/Saudacao';
+import Esconder from './components/Esconder';
+import ModoEscuroClaro from './components/ModoEscuroClaro';
+import Tarefas from './components/Tarefas';
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <View style={styles.container}> 
+      <Tarefas />
+
+
+
+
+</View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
+ container:{
     flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
     justifyContent: 'center',
-  },
+
+  }
 });
